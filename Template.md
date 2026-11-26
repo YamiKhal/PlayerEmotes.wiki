@@ -1,7 +1,7 @@
 Everything you need to start making emotes, in one zip.
 
 <p align="center">
-  <a href="https://raw.githubusercontent.com/wiki/YamiKhal/PlayerEmotes/files/PlayerEmotes-Template.zip"><b>Download the Template</b></a>
+  <a href="https://raw.githubusercontent.com/YamiKhal/PlayerEmotes/main/wiki/files/PlayerEmotes-Template.zip"><b>Download the Template</b></a>
 </p>
 
 ## What's inside
